@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Interstellar, explained</title>
+<meta name="description" content="A friendly, interactive guide to Interstellar: the story, the time travel, the black hole, the ending, the plot holes and the making of it. Full spoilers.">
+<meta name="theme-color" content="#0b0f14">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%230b0f14%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%278%27 fill=%27none%27 stroke=%27%23d8432b%27 stroke-width=%274%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-level="1">
+<a class="skip" href="#short">Skip to the explanation</a>
+
+<header class="flight" id="top">
+  <div class="stage">
+    <canvas id="fly" role="img" aria-label="Glowing particles that reshape into a planet, a wormhole, a gravity well, a black hole, two lifelines and a new world as you scroll"></canvas>
+    <div class="marks" id="marks" aria-hidden="true"><span>Topsoil, blowing away</span><span>A drying world</span><span>Near Saturn</span><span>Another galaxy</span><span>Clocks crawl</span><span>Clocks run normally</span><span>No light escapes</span><span>Glowing gas</span><span>The one who stays</span><span>The one who leaves</span><span>Breathable air</span><span>Room to start over</span></div>
+    <div class="caps" id="caps">
+      <div class="cap on"><h1>Interstellar, explained</h1><p class="sub">A father promises his daughter he'll come back. This is what it cost to keep that promise. You don't need to have seen the film. Full spoilers.</p></div>
+      <div class="cap"><h2>A tunnel between two places</h2><p class="l12">Space can bend, like a sheet of paper. Join two distant points and you can cross in moments. The film uses one to put another galaxy within reach.</p><p class="l3">General relativity allows tunnels like this, but holding one open needs negative energy. Nobody knows whether enough of it can exist.</p></div>
+      <div class="cap"><h2>One hour here, seven years at home</h2><p class="l12">Near something heavy enough, time slows down. One bad afternoon can cost you your child's whole childhood.</p><p class="l3">Seven years an hour is a slowdown of about 61,000 times. It only works if the black hole spins almost as fast as physics allows.</p></div>
+      <div class="cap"><h2>The point of no return</h2><p class="l12">Gas glows as it circles. Past the dark edge, nothing gets out, not even light. The film goes inside anyway, and that's where science hands over to imagination.</p><p class="l3">A hole of 100 million Suns is gentle at its edge, so crossing it needn't tear you apart. What happens deeper in is speculation.</p></div>
+      <div class="cap"><h2>Two lives, pulled apart</h2><p class="l12">A daughter lives almost a hundred years while her father barely ages. The film's big idea is that gravity might still connect them across time.</p><p class="l3">The story is a loop that causes itself: he sends the message that sends him. It never contradicts itself.</p></div>
+      <div class="cap"><h2>Somewhere to begin again</h2><p class="l12">After all the loss, the film ends on hope: a message gets through, people survive, and one far-off world has air you can breathe.</p><p class="l3">The missing data came from inside a black hole. Real physicists have the same gap: nobody knows how gravity and quantum rules fit together there.</p></div>
+    </div>
+    <div class="dock">
+      <div class="chap" role="group" aria-label="Jump to a chapter"><button>Earth</button><button>Wormhole</button><button>Slow time</button><button>Black hole</button><button>Lifelines</button><button>New world</button></div>
+      <a href="#short">Skip the flight</a>
+    </div>
+  </div>
+</header>
+
+<nav class="bar" aria-label="Sections">
+  <div class="links">
+    <a href="#short">Short version</a><a href="#cast">Characters</a><a href="#story">Story</a><a href="#science">Science</a><a href="#ending">Ending</a><a href="#mann">Dr. Mann</a><a href="#poem">The poem</a><a href="#whys">Whys</a><a href="#echoes">Echoes</a><a href="#holes">Plot holes</a><a href="#trivia">Trivia</a><a href="#facts">Fun facts</a><a href="#quiz">Quiz</a>
+  </div>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="How deep should explanations go?">
+      <button data-l="1" aria-pressed="true">Simple</button><button data-l="2" aria-pressed="false">Curious</button><button data-l="3" aria-pressed="false">Nerdy</button>
+    </div>
+    <button id="motion" class="ghost">Pause motion</button>
+  </div>
+  <div id="prog" aria-hidden="true"></div>
+</nav>
+
+<main>
+<section class="band dust" id="short">
+  <h2>The whole film in one minute</h2>
+  <div class="cols">
+    <p class="big">Earth is running out of food. Cooper, a pilot turned farmer, leaves his daughter Murph to look for a new home for humanity. He ends up inside a black hole, where he can reach back through time to her childhood bedroom. From there he sends her the numbers she needs to save everyone.</p>
+    <div>
+      <p>The strange "ghost" that pushed books off Murph's shelf at the start was Cooper all along, calling from the future.</p>
+      <p>Because time runs slower near the black hole, he comes back barely older. Murph is an old woman.</p>
+      <p class="note">New to this? Leave the switch in the menu on <b>Simple</b>. Choose <b>Curious</b> or <b>Nerdy</b> for more detail, mostly in the science section.</p>
+    </div>
+  </div>
+</section>
+
+<section id="cast">
+  <div class="cast-s"><h2>Who you need to know</h2><div class="world"><div class="cyl" id="cyl"></div></div><div class="who" id="who"></div>
+  <div class="dots" id="dots" role="group" aria-label="Choose a character"></div></div>
+</section>
+
+<div class="gate" data-gate="worm" aria-hidden="true"><div class="gate-s"><div class="fly"><b>Ten scenes</b><b>Eighty-nine years</b><b>One promise</b></div></div></div>
+
+<section id="story">
+  <div class="band space"><h2>The story, and the years it cost</h2>
+  <p class="lead">Keep an eye on Murph's age. It is the easiest way to follow the film.</p></div>
+  <div class="reel"><div class="stage2"><div id="beats"></div>
+    <div class="hud"><div class="hud-age"><span>Murph's age</span><b id="age">10</b><span id="note"></span></div>
+      <div class="hud-yr"><span><b id="yrs">0</b> years on Earth since launch</span><div class="yr"><i id="span"></i></div></div></div>
+  </div></div>
+</section>
+
+
+
+<section id="science">
+  <div class="band space">
+  <h2>Seven ideas that unlock the film</h2>
+
+  <article class="lab">
+    <div>
+      <h3>Strong gravity slows time</h3>
+      <p class="l1">Time isn't the same everywhere. The closer you are to something very heavy, the slower your clock runs compared with everyone else's. You feel nothing odd. You only find out when you get home.</p>
+      <p class="l2">This is real and measured. GPS satellites' clocks drift from ours every day and must be corrected. The film uses the same effect, turned up enormously by a planet skimming a giant black hole.</p>
+      <p class="l3">Seven years per hour is a factor of about 61,000. A planet on a stable orbit only gets that from a hole spinning within roughly one part in 100 trillion of the maximum. Kip Thorne worked that out to meet Christopher Nolan's request for the number.</p>
+    </div>
+    <div class="rig">
+      <label for="hrs">Time you spend on the water planet</label>
+      <output id="hOut" class="num"></output>
+      <input id="hrs" type="range" min="0" max="300" value="200" step="5">
+      <div class="bars"><div><span>You age</span><i id="b1"></i></div><div><span>Earth ages</span><i id="b2"></i></div></div>
+      <p>Passes on Earth <output id="yOut" class="num"></output></p>
+      <p id="yMsg" aria-live="polite"></p>
+    </div>
+  </article>
+
+  <article class="lab" id="listen">
+    <div>
+      <h3>Listen to time pass</h3>
+      <p class="l12">On the water planet the music ticks. Fans have timed the ticks at about one every second and a quarter. At seven years an hour, each tick is most of a day gone on Earth. Start it, and watch what you lose.</p>
+      <p class="l3">1.25 seconds at seven years an hour is about 21 hours. A full day takes 1.4 seconds. We found no confirmation that the match was planned, so treat it as a fan's calculation.</p>
+      <p>Much of the score is played on a church organ, an instrument that needs air to make a sound. So do astronauts. And when the camera goes outside the ship, the film often drops to silence, because space has no air to carry sound.</p>
+    </div>
+    <div class="rig tick">
+      <svg id="tk" viewBox="0 0 220 220" aria-hidden="true"><circle cx="110" cy="110" r="100" fill="none" stroke="#2b3944" stroke-width="2"/><g id="tkm"></g><circle id="tkp" cx="110" cy="110" r="46" fill="#8fc1c4"/></svg>
+      <div>
+        <p>You have been here <output id="tkY" class="num">0 s</output></p>
+        <p>Gone by on Earth <output id="tkE" class="num">nothing yet</output></p>
+        <div class="row"><button class="btn" id="tkGo">Start the clock, with sound</button><button class="btn alt" id="tkOut" hidden>Step outside the ship</button></div>
+        <p id="tkMsg" aria-live="polite">A plain click we made ourselves, not music from the film.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="lab">
+    <div>
+      <h3>A wormhole is a shortcut</h3>
+      <p class="l1">Draw two dots at opposite ends of a sheet of paper. Walking between them takes ages. Now bend the paper until the dots nearly touch, and poke a hole. That's a wormhole.</p>
+      <p class="l2">Nobody in the film travels faster than light. They cross a short tunnel joining two distant places. From outside, its mouth looks like a ball, because a hole in three-dimensional space is a sphere.</p>
+      <p class="l3">General relativity permits wormholes on paper, but holding one open needs matter with negative energy, and nobody knows whether enough can exist. The film hands that problem to a far more advanced civilisation.</p>
+    </div>
+    <div class="rig">
+      <svg id="fold" viewBox="0 0 600 330" role="img" aria-label="Side view of a sheet of space bending until its two ends almost meet"></svg>
+      <label for="bend">Bend space</label>
+      <input id="bend" type="range" min="0" max="100" value="62">
+      <p id="foldMsg"></p>
+    </div>
+  </article>
+
+  </div>
+  <div class="deep" id="hole3d"><div class="deep-s">
+    <canvas id="bh2" role="img" aria-label="A simulated black hole that grows as you scroll closer"></canvas><div class="void" aria-hidden="true"></div>
+    <div class="deep-cs"><div class="deep-c"><h3>There it is</h3><p class="l12">A black hole is a place where gravity wins completely. You can't see the hole itself, only the glowing gas falling around it.</p><p class="l3">The gas heats up by friction as it spirals in. Nearer the hole it moves faster and glows hotter.</p></div><div class="deep-c"><h3>Your eyes are being tricked</h3><p class="l12">That arch over the top is the back of the disk. Gravity bends its light up and over, so you see behind the hole and in front of it at once.</p><p class="l3">This picture traces each ray of light backwards through curved space, for a hole that isn't spinning. The film's team traced a spinning one.</p></div><div class="deep-c"><h3>One side burns brighter</h3><p class="l12">Gas racing towards you looks brighter than gas racing away. The film left this out so it wouldn't confuse people. Use the buttons to compare.</p><p class="l3">It is called relativistic beaming. The film's images also used 0.6 of maximum spin, though the plot needs nearly 1, because a faster spin flattens one side of the shadow.</p></div><div class="deep-c"><h3>Now watch the clock</h3><p class="l12">Every step closer, your time runs slower. An hour for you becomes much longer for everyone you left behind.</p><p class="l3">The clock here uses the simple formula for hovering over a hole that doesn't spin. Seven years an hour needs a planet orbiting one that spins almost as fast as physics allows.</p></div><div class="deep-c"><h3>The edge</h3><p class="">There is no wall here and no sound. It's just the last place light could have turned back.</p></div></div>
+    <div class="deep-h"><div><span>Distance from the centre</span><b id="hd">30</b><span>times the hole's radius</span></div><div><span>Far away, one hour here lasts</span><b id="ht">1 h 01 min</b></div>
+      <div class="seg" role="group" aria-label="Brightness"><button data-d="1" aria-pressed="true">Lopsided, as in nature</button><button data-d="0" aria-pressed="false">Even, as in the film</button></div></div>
+  </div></div>
+  <div class="deep" id="tess3d"><div class="deep-s">
+    <canvas id="tess" role="img" aria-label="A point that grows into a line, a square, a cube and a tesseract, then a hallway of cubes you travel through"></canvas>
+    <b class="dim" id="dim" aria-hidden="true">0D</b>
+    <div class="deep-cs"><div class="deep-c"><h3>Start with a point</h3><p class="">It has no size and nowhere to go. Zero directions.</p></div><div class="deep-c"><h3>Stretch it into a line</h3><p class="">Now you can move forward and back. One direction.</p></div><div class="deep-c"><h3>Pull the line sideways</h3><p class="">It becomes a square. Two directions.</p></div><div class="deep-c"><h3>Lift the square</h3><p class="">It becomes a cube. Three directions, and that's all our eyes know.</p></div><div class="deep-c"><h3>Now pull once more</h3><p class="l12">Move the whole cube in a direction you can't point to. That is a tesseract. The red lines are the new direction.</p><p class="l3">A tesseract has 16 corners, 32 edges, 24 square faces and 8 cubes. You are seeing its shadow. The inner cube is the same size, only further away in the fourth direction.</p></div><div class="deep-c"><h3>What if that direction were time?</h3><p class="l12">This is the film's big leap. Each cube is the same room at a different moment, lined up like rooms along a hallway.</p><p class="l3">Strictly, a tesseract's fourth axis is a direction in space. Treating it as time is the film's idea, not geometry.</p></div><div class="deep-c"><h3>So you can walk through it</h3><p class="">Keep going. Past and future aren't gone or waiting. They are just further along. That's how Cooper reaches a day that ended long ago.</p></div></div>
+  </div></div>
+  <div class="band space">
+  <article class="lab" id="plans">
+    <div>
+      <h3>Two plans, and one is a lie</h3>
+      <p class="l1">NASA has two ways to save humanity. Plan A lifts the people off Earth. Plan B leaves them there, and starts again on a new planet with frozen embryos. Everyone on the ship is working for Plan A. Professor Brand already knows it can't work.</p>
+      <p class="l2">Plan A needs an equation that lets people control gravity and lift huge stations into space. The professor had only solved half. The other half needed facts about the inside of a black hole, and no one can look in there and report back. So he kept quiet and sent the crew to do Plan B.</p>
+      <p class="l3">The missing half is how gravity behaves at the tiniest scale, where general relativity and quantum mechanics disagree. That is a real unsolved problem. Solving it wouldn't obviously let anyone lift a city, and Kip Thorne files that part under speculation.</p>
+    </div>
+    <div class="rig">
+      <div class="seg" role="group" aria-label="Choose a plan"><button data-p="a" aria-pressed="true">Plan A</button><button data-p="b" aria-pressed="false">Plan B</button></div>
+      <svg id="plan" viewBox="0 0 600 300" role="img" aria-label="Earth on the left, a new home on the right, and a path between them"></svg>
+      <p id="planMsg" aria-live="polite"></p>
+      <button class="btn" id="planGo">Drop in the black hole data</button>
+    </div>
+  </article>
+
+  <article class="lab">
+    <div>
+      <h3>Gravity can carry a message</h3>
+      <p class="l1">Inside the black hole, Cooper can see every moment of Murph's bedroom, like pages of a book. He can't speak to her, but he can nudge things: books, dust, and finally the second hand of her watch.</p>
+      <p class="l2">The film supposes that gravity can reach across time when nothing else can. So Cooper uses small pushes as a code. The robot TARS has measured the inside of the black hole, and the watch ticks out those readings in Morse.</p>
+      <p class="l3">In the film, an extra dimension lets time be walked through like a corridor. That is speculation. Some theories do let gravity spread into extra dimensions while light and matter stay put, but none shows it can signal to the past.</p>
+    </div>
+    <div class="rig watch">
+      <svg id="watch" viewBox="0 0 200 200" role="img" aria-label="A watch whose second hand twitches in Morse code"></svg>
+      <div>
+        <label for="msg">Send a word through time</label>
+        <div class="row"><input id="msg" maxlength="12" value="HOME" autocomplete="off"><button id="send" class="btn">Send</button></div>
+        <p id="code" class="code" aria-live="polite"></p>
+        <p>Short twitch is a dot. Long twitch is a dash.</p>
+      </div>
+    </div>
+  </article>
+  </div>
+</section>
+
+<section class="band shelf" id="ending">
+  <h2>The ending, step by step</h2>
+  <p class="lead">The story is a loop. Each event causes the next, and the last one causes the first. Keep scrolling to turn it.</p>
+  <div class="loop-pin"><div class="loop"><svg id="ring" viewBox="0 0 400 400" aria-label="Six events arranged in a circle"></svg>
+    <div class="loop-t"><div class="loop-say" aria-live="polite"><h3 id="lt"></h3><p id="lp"></p></div><div class="row"><button class="ghost" id="lb">Back</button><button class="btn" id="ln">Next event</button></div></div>
+  </div></div>
+  <div class="qa" id="qa"></div>
+</section>
+
+<section class="band ice" id="mann">
+  <h2>What Dr. Mann is really saying</h2>
+  <div class="cols">
+    <p class="big">Mann isn't a monster. He is a brave man who broke, and every speech he gives is partly a confession.</p>
+    <div><p>He was called the best of the explorers, the one who inspired the rest. His name even sounds like "man". Many viewers take that as a hint that he stands for what any of us might do when we're alone and terrified.</p></div>
+  </div>
+  <div id="mannList"></div>
+  <div class="cols after">
+    <div><h3>Is he right about fear?</h3>
+    <p>The film gives him a serious idea, then tests it. The fear of death does push people to do astonishing things. But look at who saves the day: TARS and CASE, machines with no fear, and Cooper, who wins by letting go of his own life.</p></div>
+    <div><h3>Mann and Cooper are mirrors</h3>
+    <p>Both men want to live and both want to get away. Mann saves himself and calls it saving humanity. Cooper sets out to get home to his children, then gives that up so Amelia can escape. Same instinct, opposite choice.</p></div>
+  </div>
+</section>
+
+<section class="band space" id="poem">
+  <h2>Why that poem keeps coming back</h2>
+  <div class="cols">
+    <div><p class="big">It is "Do not go gentle into that good night" by the Welsh poet Dylan Thomas. Its message is simple: don't accept death quietly. Fight for every last bit of light.</p></div>
+    <div><p>Thomas wrote it around 1947, and it was published in 1951. It is usually read as a son's plea to his father, who was seriously ill.</p>
+    <p>That makes it a perfect match. The poem is a child begging a parent not to go. So is the film.</p></div>
+  </div>
+  <div class="three" id="poemList"></div>
+  <div class="cols after">
+    <div><h3>"Night" and "light"</h3>
+    <p>In the poem, night stands for death and light for life. In the film they become real things: a dying planet under dust, and a black hole no light can leave. Cooper flies straight into the dark and comes back with the answer.</p></div>
+    <div><h3>Even its shape fits</h3>
+    <p>The poem is a villanelle, a 19-line form in which two lines keep returning until they meet at the end. Each time, they mean a little more. The film works the same way: the books, the dust and the watch all come back with new meaning.</p></div>
+  </div>
+  <figure class="vil-f"><div class="vil" role="img" aria-label="Diagram of the poem's 19 lines. One repeated line appears as lines 1, 6, 12 and 18. The other appears as lines 3, 9, 15 and 19. They finish side by side."></div>
+  <figcaption>The poem's 19 lines. The <b class="ra">first</b> and <b class="rb">second</b> repeated lines keep returning, and only meet at the very end.</figcaption></figure>
+  <p><a href="https://poets.org/poem/do-not-go-gentle-good-night">Read the full poem at poets.org</a></p>
+</section>
+
+
+<section id="close">
+  <div class="close-s"><div class="clock"><p class="cy"><b id="cy">0</b> <span>years on Earth since the launch</span> <em id="ce"></em></p>
+    <div class="lives"><div class="ln" data-n="murph"><span>Murph <b></b></span><i></i></div><div class="ln" data-n="tom"><span>Tom <b></b></span><i></i></div><div class="ln" data-n="rom"><span>Romilly <b></b></span><i></i></div><div class="ln" data-n="coop"><span>Cooper <b></b></span><i></i></div><div class="ln" data-n="amel"><span>Amelia <b></b></span><i></i></div></div>
+    <input id="cr" type="range" min="0" max="89" value="0" aria-label="Years on Earth since the launch">
+    <p class="note">Bars show years each person lived through. We assume deep sleep doesn't age you. The film never explains the last dozen years.</p></div>
+  <p class="c1">He left when she was ten. He came back when she was nearly a hundred.</p>
+  <p class="c2">Strip away the physics and this is about a parent who leaves, a child who waits, and the time neither can get back.</p></div>
+</section>
+
+<section class="band space" id="extras">
+  <h2>That's the film</h2>
+  <p class="big">Stay if you'd like to argue about it.</p>
+  <p class="more"><a href="#whys">Every why, answered</a><a href="#echoes">Myths, ghosts and other films</a><a href="#holes">Judge the plot holes</a><a href="#trivia">True or false</a><a href="#facts">Fun facts</a><a href="#quiz">Test yourself</a></p>
+</section>
+
+<section class="band dust" id="whys">
+  <h2>But why?</h2>
+  <p class="lead">Thirty questions people often ask after the film. Choose one to open it.</p>
+  <div class="find">
+    <div class="chips" role="group" aria-label="Filter questions"><button data-w="all" aria-pressed="true">All</button><button data-w="people" aria-pressed="false">People</button><button data-w="mission" aria-pressed="false">The mission</button><button data-w="science" aria-pressed="false">Science</button><button data-w="ending" aria-pressed="false">The ending</button></div>
+    <div><label for="wq">Search the questions</label><input id="wq" type="search" placeholder="watch, Romilly, wormhole" autocomplete="off"></div>
+  </div>
+  <p id="wn" class="score" aria-live="polite"></p>
+  <div id="whyList"></div>
+</section>
+
+<section class="band space" id="echoes">
+  <h2>Echoes of other stories</h2>
+  <p class="lead">Interstellar is full of echoes: ancient tales, ghost stories, science fiction, real history. Drag the map and pick a star. Each one says how we know: the makers told us, it's in the film, it came later, or it's our own comparison.</p>
+  <div class="chips" role="group" aria-label="Filter references"><button data-e="all" aria-pressed="true">Everything</button><button data-e="old" aria-pressed="false">Ancient and old tales</button><button data-e="spirit" aria-pressed="false">The unseen</button><button data-e="scifi" aria-pressed="false">Science fiction</button><button data-e="pop" aria-pressed="false">Film and pop culture</button><button data-e="real" aria-pressed="false">Real history</button></div>
+  <div class="sky"><canvas id="sky" role="img" aria-label="A star map of references around the film. The same references are listed as buttons below."></canvas>
+    <div><article id="eCard" aria-live="polite"></article><div class="row"><button class="btn alt" id="ePrev">Back</button><button class="btn" id="eNext">Next star</button></div></div></div>
+  <div id="eList" role="group" aria-label="All references"></div>
+</section>
+
+<section class="band ice" id="holes">
+  <h2>Plot hole, or not?</h2>
+  <p class="lead">Make your call first, then see ours. These verdicts are judgements, so feel free to argue.</p>
+  <p class="score" id="score" aria-live="polite"></p>
+  <div id="holeList"></div>
+  <h2 class="sub">Fan theories, weighed</h2>
+  <p class="lead">How much does the film really support them? Vote, then see the evidence.</p>
+  <div id="theoryList"></div>
+</section>
+
+<section class="band shelf" id="trivia">
+  <h2>True or false?</h2>
+  <div class="deck"><div class="pile" id="pile"></div><div class="deck-t"><p class="big" id="tscore" aria-live="polite"></p>
+    <div class="row"><button class="btn" id="tt">True</button><button class="btn alt" id="tf">False</button><button class="btn" id="tn" hidden>Next card</button></div></div></div>
+</section>
+
+<section class="band corn" id="facts">
+  <div class="rail-pin"><div class="rail"><h2>Fun facts to tell a friend</h2><div class="facts" id="factList"></div></div></div>
+</section>
+
+<section class="band dust" id="quiz">
+  <h2>Could you explain it to a friend now?</h2>
+  <div id="quizBox"></div>
+</section>
+</main>
+
+<footer class="band space">
+  <h2>Sources</h2>
+  <ul class="src">
+    <li><a href="https://arxiv.org/abs/1502.03808">James, von Tunzelmann, Franklin and Thorne, 2015: the black hole images</a></li>
+    <li><a href="https://www.space.com/28077-science-of-interstellar-book-excerpt.html">Excerpt from Kip Thorne's The Science of Interstellar</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Interstellar_(film)">Interstellar on Wikipedia: production</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/List_of_accolades_received_by_Interstellar">Awards list</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Do_not_go_gentle_into_that_good_night">Do not go gentle into that good night: history and form</a></li>
+    <li><a href="https://www.nbcnews.com/pop-culture/interstellar-imax-70mm-rerelease-popular-box-office-rcna184161">NBC News on the 2024 re-release</a></li>
+    <li><a href="https://moveablefest.com/christopher-nolan-interstellar-inspirations/">Nolan on the films behind Interstellar</a></li>
+    <li><a href="https://www.kcrw.com/culture/shows/design-and-architecture/nathan-crowley-constructs-a-beautifully-grim-future-in-space-for-interstellar">Nathan Crowley on designing TARS</a></li>
+    <li><a href="https://phys.org/news/2014-10-qa-interstellar-filmmaker-nolan-robots.html">Nolan on his robots and 2001</a></li>
+    <li><a href="https://paw.princeton.edu/article/physicist-hollywood">Kip Thorne, Carl Sagan and Contact</a></li>
+    <li><a href="https://www.yahoo.com/movies/interstellar-reading-list-what-books-were-on-the-102013440002.html">The books on Murph's shelf</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Urashima_Tar%C5%8D">Urashima Tarō</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Ouroboros">The ouroboros</a></li>
+    <li><a href="https://www.smithsonianmag.com/history/the-fox-sisters-and-the-rap-on-spiritualism-99663697/">Smithsonian on the Fox sisters</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Overview_effect">The overview effect</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Charles_Howard_Hinton">Charles Hinton and the word tesseract</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/The_Dust_Bowl_(miniseries)">Ken Burns: The Dust Bowl</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Johann_Karl_Friedrich_Z%C3%B6llner">Johann Zöllner and the fourth dimension</a></li>
+    <li><a href="https://nofilmschool.com/interstellar-music-timed-to-physics">The ticking on the water planet</a></li>
+    <li><a href="https://www.sciencefriday.com/articles/truth-educated-guesses-and-speculations-in-interstellar/">Truth, educated guesses and speculation in Interstellar</a></li>
+    <li><a href="https://collider.com/interstellar-original-ending-jonathan-nolan/">Jonathan Nolan on the first ending</a></li>
+    <li><a href="https://looper.com/834757/the-major-murph-clue-you-missed-early-in-interstellar">The early clue about Murph</a></li>
+  </ul>
+  <p class="note">Unofficial fan-made commentary, not connected with the filmmakers. Interstellar (2014) and the stills and silent clips of about four seconds shown here belong to Paramount Pictures and Warner Bros. They are used for commentary. The diagrams and simulations are original.</p>
+  <a href="#top">Back to the top</a>
+</footer>
+<script src="data.js"></script><script src="flight.js"></script><script src="tesseract.js"></script><script src="blackhole.js"></script><script src="app.js"></script><script src="echoes.js"></script><script src="motion.js"></script>
+</body></html>
