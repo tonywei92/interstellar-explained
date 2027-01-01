@@ -12,7 +12,7 @@ try{if(/^[123]$/.test(localStorage.level))setLevel(+localStorage.level)}catch{}
 /* story */
 $('#beats').innerHTML=BEATS.map(b=>`<div class="scene">${b.clip
  ?`<video muted loop playsinline preload="none" poster="assets/clip/${b.clip}.webp" src="assets/clip/${b.clip}${(w=>w<900?'-small':w>2100?'-large':'')(innerWidth*Math.min(devicePixelRatio,2))}.mp4" aria-label="Silent clip from the film: ${b.t}"></video>`
- :`<img decoding="async" src="assets/img/${b.img}-2560.webp" srcset="${[1280,2560,3840].map(w=>`assets/img/${b.img}-${w}.webp ${w}w`).join()}" sizes="max(100vw,178vh)" alt="Still from the film: ${b.t}">`}</div>`).join('')+BEATS.map(b=>`<article class="beat-c" style="--bg:${b.bg};--fg:${b.fg}"><h3>${b.t}</h3><p>${b.x}</p></article>`).join('');
+ :`<img loading="lazy" decoding="async" src="assets/img/${b.img}-2560.webp" srcset="${[1280,2560,3840].map(w=>`assets/img/${b.img}-${w}.webp ${w}w`).join()}" sizes="max(100vw,178vh)" alt="Still from the film: ${b.t}">`}</div>`).join('')+BEATS.map(b=>`<article class="beat-c" style="--bg:${b.bg};--fg:${b.fg}"><h3>${b.t}</h3><p>${b.x}</p></article>`).join('');
 
 /* black hole lab, drawn only while visible */
 const holes=[{c:$('#bh2'),b:blackHole($('#bh2'),{tilt:.1}),on:false},{c:$('#tess'),b:tesseract($('#tess')),on:false}];
@@ -106,6 +106,8 @@ $('#ring').innerHTML='<circle cx="200" cy="200" r="145" fill="none" stroke="#a57
 const gs=$$('#ring g');
 const go=i=>{at=(i+6)%6;$('#lt').textContent=LOOP[at][0];$('#lp').textContent=LOOP[at][1];gs.forEach((g,k)=>{g.children[0].setAttribute('fill',k===at?'#d8432b':'#e0c7a8');g.children[1].setAttribute('fill',k===at?'#fff':'#3a2116');g.setAttribute('aria-pressed',k===at)});$('#ln').textContent=at===5?'Back to the first event':'Next event'};
 go(0);window.site.loop=go;
+// the stills are lazy until the reader gets near, then all load together so no scene opens empty
+{const near=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){$$('#beats img').forEach(i=>i.loading='eager');near.disconnect()}},{rootMargin:'100%'});near.observe($('#cast'));near.observe($('#story'))}
 $('#qa').innerHTML=QA.map(q=>`<div><h3>${q[0]}</h3><p>${q[1]}</p></div>`).join('');
 
 /* Dr. Mann and the poem */
@@ -121,11 +123,11 @@ wb.forEach(b=>b.onclick=()=>{press(wb,b);wk=b.dataset.w;sift()});$('#wq').oninpu
 
 /* plot holes */
 let done=0,agree=0;const tally=()=>$('#score').textContent=done?`${done} of ${HOLES.length} judged. You agreed with us on ${agree}.`:`${HOLES.length} to judge.`;tally();
-const ballot=(list,to,labels,count)=>list.forEach(h=>{const d=document.createElement('article');d.className='hole';
- d.innerHTML=`<h3>${h.q}</h3><div><div class="row">${labels.map(l=>`<button class="ghost" data-g="${l[0]}">${l[1]}</button>`).join('')}</div></div>`;
+const ballot=(list,to,labels,count)=>{$(to).textContent='';list.forEach(h=>{const d=document.createElement('article');d.className='hole';
+ d.innerHTML=`<h3>${h.q}</h3><div><div class="row">${labels.map(l=>`<button class="ghost" data-g="${l[0]}">${l[1]}</button>`).join('')}</div><div hidden><p>${h.l}</p><p>${h.a}</p></div></div>`;
  const box=d.lastElementChild;
  box.querySelectorAll('button').forEach(b=>b.onclick=()=>{const same=b.dataset.g===h.v;if(count){done++;agree+=same;tally()}box.innerHTML=`<p class="v ${h.v}" tabindex="-1">${h.l}</p><p>${h.a}</p><p class="note">You said: ${b.textContent.toLowerCase()}. ${same?'We agree.':'We see it differently.'}</p>`;box.firstChild.focus({preventScroll:true})});
- $(to).append(d)});
+ $(to).append(d)})};
 ballot(HOLES,'#holeList',[['bad','Real hole'],['mid','A stretch'],['ok','It has an answer']],true);
 ballot(THEORIES,'#theoryList',[['ok','I buy it'],['mid','Maybe'],['bad','No way']],false);
 
